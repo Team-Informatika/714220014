@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <title>Kampus – Wafid</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Informasi kampus Wafid Adzka: D4 Teknik Informatika, Universitas Logistik & Bisnis Internasional (ULBI), Bandung." />
+  <meta name="description" content="Pendidikan Wafid Adzka: lulusan D4 Teknik Informatika Universitas Logistik & Bisnis Internasional (ULBI) Bandung tahun 2026, IPK 3.31, tugas akhir klasifikasi Alzheimer berbasis deep learning." />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -141,24 +141,91 @@
           Rumah belajar saya 🎓
         </span>
         <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight">
-          Informasi <span class="gradient-text">Kampus</span>
+          Pendidikan <span class="gradient-text">Saya</span>
         </h2>
       </div>
 
       <!-- DESKRIPSI -->
-     <section class="reveal card-glass rounded-3xl shadow-xl p-6 md:p-10 space-y-4 text-gray-700 dark:text-gray-300 leading-relaxed">
+      <section class="reveal card-glass rounded-3xl shadow-xl p-6 md:p-10 space-y-4 text-gray-700 dark:text-gray-300 leading-relaxed">
         <p>
-          Saya adalah lulusan
+          Saya lulusan tahun 2026 dari
           <a href="https://ulbi.ac.id" target="_blank" rel="noopener"
             class="font-semibold text-blue-500 hover:text-blue-400 underline decoration-dotted underline-offset-4">Universitas Logistik &amp; Bisnis Internasional (ULBI)</a>,
           kampus BUMN milik PT Pos Indonesia yang berfokus pada logistik, bisnis, dan teknologi.
         </p>
         <p>
-          Saya telah menyelesaikan pendidikan di
+          Saya menyelesaikan pendidikan di
           <a href="https://if.ulbi.ac.id/" target="_blank" rel="noopener"
             class="font-semibold text-blue-500 hover:text-blue-400 underline decoration-dotted underline-offset-4">Program Studi D4 Teknik Informatika</a>
-          dengan fokus pada pengembangan software, UI/UX, dan teknologi industri digital.
+          dalam 8 semester dengan IPK 3.31, dengan fokus pada pengembangan software, UI/UX, dan teknologi industri digital.
         </p>
+      </section>
+
+      <!-- RINGKASAN AKADEMIK -->
+      <section class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="reveal card-glass text-center rounded-2xl p-5 shadow hover:-translate-y-1 hover:shadow-xl">
+          <p class="text-3xl font-extrabold gradient-text">2026</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Tahun Lulus</p>
+        </div>
+        <div class="reveal card-glass text-center rounded-2xl p-5 shadow hover:-translate-y-1 hover:shadow-xl" style="transition-delay:.05s">
+          <p class="text-3xl font-extrabold gradient-text">8</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Semester</p>
+        </div>
+        <div class="reveal card-glass text-center rounded-2xl p-5 shadow hover:-translate-y-1 hover:shadow-xl" style="transition-delay:.1s">
+          <p class="text-3xl font-extrabold gradient-text">3.31</p>
+          <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">IPK</p>
+        </div>
+      </section>
+
+      <!-- BAR IPK -->
+      <section class="reveal card-glass rounded-2xl shadow p-5 mt-4">
+        <div class="flex items-center justify-between mb-2 text-sm">
+          <span class="font-semibold">Indeks Prestasi Kumulatif</span>
+          <span class="text-gray-500 dark:text-gray-400">3.31 / 4.00</span>
+        </div>
+        <div class="h-3 rounded-full bg-gray-200 dark:bg-white/10 overflow-hidden"
+             role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="3.31" aria-label="Indeks Prestasi Kumulatif">
+          <div class="bar-fill h-full rounded-full bg-gradient-to-r from-yellow-400 via-orange-400 to-pink-500" style="--w: 82.75%"></div>
+        </div>
+      </section>
+
+      <!-- TUGAS AKHIR -->
+      <section class="mt-12">
+        <h3 class="reveal text-2xl font-bold mb-6 text-center sm:text-left">
+          Tugas <span class="gradient-text">Akhir</span>
+        </h3>
+
+        <div class="reveal card-glass rounded-3xl shadow-xl p-6 md:p-8">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 shrink-0 grid place-items-center rounded-xl bg-sky-400/20 text-2xl">🧠</div>
+            <div class="min-w-0">
+              <p class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">Judul Tugas Akhir</p>
+              <h4 class="text-lg md:text-xl font-bold leading-snug mt-1">
+                Perbandingan Model Deep Learning untuk Klasifikasi Tingkat Penyakit Alzheimer pada Citra MRI dan Implementasi pada Dashboard Streamlit
+              </h4>
+            </div>
+          </div>
+
+          <p class="text-gray-700 dark:text-gray-300 leading-relaxed mt-5">
+            Penelitian ini membandingkan lima model transfer learning (EfficientNetB0, ResNet50, VGG16, MobileNetV2, DenseNet121)
+            untuk mengklasifikasikan tingkat Alzheimer pada citra MRI, lalu menerapkannya ke dashboard Streamlit dengan
+            visualisasi Grad-CAM.
+          </p>
+
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-sky-400/20 text-sky-700 dark:text-sky-300 border border-sky-400/30">Deep Learning</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-purple-400/20 text-purple-700 dark:text-purple-300 border border-purple-400/30">Citra MRI</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-pink-400/20 text-pink-700 dark:text-pink-300 border border-pink-400/30">Grad-CAM</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-yellow-400/20 text-yellow-700 dark:text-yellow-300 border border-yellow-400/30">Streamlit</span>
+          </div>
+
+          <div class="flex flex-wrap gap-3 mt-6">
+            <a href="projects.html"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-gray-900 bg-gradient-to-r from-yellow-400 to-orange-400 shadow-lg shadow-orange-500/20 hover:shadow-orange-500/40 hover:-translate-y-0.5 transition">
+              🚀 Lihat Proyek Dashboard →
+            </a>
+          </div>
+        </div>
       </section>
 
       <!-- DETAIL KAMPUS -->
@@ -186,10 +253,10 @@
           </div>
 
           <div class="reveal card-glass flex items-center gap-4 rounded-2xl p-5 shadow hover:-translate-y-1 hover:shadow-xl" style="transition-delay:.1s">
-            <div class="w-12 h-12 shrink-0 grid place-items-center rounded-xl bg-pink-400/20 text-2xl">📚</div>
+            <div class="w-12 h-12 shrink-0 grid place-items-center rounded-xl bg-pink-400/20 text-2xl">🎓</div>
             <div class="min-w-0">
-              <p class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">Semester</p>
-              <p class="font-semibold">8</p>
+              <p class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">Status</p>
+              <p class="font-semibold">Lulus 2026</p>
             </div>
           </div>
 
@@ -200,24 +267,6 @@
               <p class="font-semibold">Jl. Sariasih No.64, Sarijadi, Bandung</p>
             </div>
           </div>
-
-          <a href="mailto:info@ulbi.ac.id" class="reveal card-glass flex items-center gap-4 rounded-2xl p-5 shadow" style="transition-delay:.2s">
-            <div class="w-12 h-12 shrink-0 grid place-items-center rounded-xl bg-red-400/20 text-2xl">✉️</div>
-            <div class="min-w-0">
-              <p class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">Email Kampus</p>
-              <p class="font-semibold truncate">info@ulbi.ac.id</p>
-            </div>
-            <span class="arrow ml-auto text-gray-400">→</span>
-          </a>
-
-          <a href="tel:+6281311110194" class="reveal card-glass flex items-center gap-4 rounded-2xl p-5 shadow" style="transition-delay:.25s">
-            <div class="w-12 h-12 shrink-0 grid place-items-center rounded-xl bg-green-400/20 text-2xl">📞</div>
-            <div class="min-w-0">
-              <p class="text-xs uppercase tracking-wider text-gray-500 dark:text-gray-400">Telepon</p>
-              <p class="font-semibold">+62 813-1111-0194</p>
-            </div>
-            <span class="arrow ml-auto text-gray-400">→</span>
-          </a>
 
         </div>
       </section>
