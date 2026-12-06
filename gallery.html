@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <title>Gallery – Wafid</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Galeri hasil karya video, foto, sertifikat, dan publikasi jurnal Wafid Adzka." />
+  <meta name="description" content="Galeri hasil karya video, foto, sertifikat, buku, dan publikasi jurnal Wafid Adzka." />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -173,7 +173,7 @@
           <span class="gradient-text">Gallery</span> Karya
         </h2>
         <p class="text-gray-600 dark:text-gray-400 mt-3 max-w-xl mx-auto">
-          Kumpulan jurnal, sertifikat, video, dan foto hasil dokumentasi serta konten yang pernah saya buat.
+          Kumpulan jurnal, buku, sertifikat, video, dan foto hasil dokumentasi serta konten yang pernah saya buat.
         </p>
       </div>
 
@@ -181,6 +181,7 @@
       <div class="reveal flex flex-wrap justify-center gap-2 mb-10" role="group" aria-label="Filter galeri">
         <button class="filter-btn active px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20" data-filter="all">Semua</button>
         <button class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20" data-filter="jurnal">📄 Jurnal</button>
+        <button class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20" data-filter="buku">📚 Buku</button>
         <button class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20" data-filter="sertifikat">🏅 Sertifikat</button>
         <button class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20" data-filter="video">🎬 Video</button>
         <button class="filter-btn px-4 py-2 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20" data-filter="foto">📷 Foto</button>
@@ -240,6 +241,61 @@
                 <a href="https://doi.org/10.25134/ilkom.v20i2.556" target="_blank" rel="noopener"
                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold border border-gray-300 dark:border-white/20 hover:border-yellow-400 transition">
                   DOI
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- BUKU -->
+      <section id="sec-buku" data-section="buku" class="mt-14">
+        <h3 class="reveal text-2xl font-bold mb-6 text-center sm:text-left">
+          Karya <span class="gradient-text">Buku</span>
+        </h3>
+
+        <article class="reveal card-glass journal-card rounded-2xl p-6 md:p-8 shadow">
+          <div class="flex flex-col sm:flex-row gap-6">
+
+            <!-- Sampul (disembunyikan otomatis jika gambar gagal dimuat) -->
+            <div class="shrink-0 mx-auto sm:mx-0">
+              <img src="https://raw.githubusercontent.com/MuhDanyMaruf/Kiat-Jitu-Membuat-Aplikasi-Simpan-Pinjam/master/1.png"
+                   alt="Sampul buku Kiat Jitu Membuat Aplikasi Simpan Pinjam"
+                   onerror="this.closest('div').style.display='none'"
+                   class="w-40 md:w-48 h-auto rounded-xl shadow-2xl border border-gray-200 dark:border-white/10" loading="lazy" />
+            </div>
+
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-2 mb-3">
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-yellow-400/20 text-yellow-700 dark:text-yellow-300">Penerbit Bukupedia</span>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-sky-400/20 text-sky-700 dark:text-sky-300">82 halaman</span>
+                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-700 dark:text-emerald-300">2023</span>
+              </div>
+
+              <h4 class="text-lg md:text-xl font-bold leading-snug">Kiat Jitu Membuat Aplikasi Simpan Pinjam</h4>
+
+              <p class="text-sm mt-3 text-gray-700 dark:text-gray-300">
+                <span class="font-semibold">Wafid Adzka Haifan Mukhayyar</span>, Muh Dany Maruf Riadi, Cahyo Prianto
+              </p>
+              <p class="text-sm text-gray-500 dark:text-gray-400">
+                Editor: Roni Andarsyah · 15,5 × 23 cm
+              </p>
+
+              <p class="text-sm mt-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+                Panduan membuat aplikasi simpan pinjam untuk kelompok atau komunitas, dengan fitur manajemen anggota, pencatatan transaksi, pengelolaan pinjaman, dan laporan keuangan. Pembahasannya mencakup pemahaman proses simpan pinjam, analisis kebutuhan pengguna, pengembangan perangkat lunak, pengujian, hingga implementasi.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mt-4">
+                <span class="text-xs px-2.5 py-1 rounded-md bg-gray-200/70 dark:bg-white/10">Aplikasi Simpan Pinjam</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-gray-200/70 dark:bg-white/10">Pengembangan Perangkat Lunak</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-gray-200/70 dark:bg-white/10">Analisis Kebutuhan</span>
+                <span class="text-xs px-2.5 py-1 rounded-md bg-gray-200/70 dark:bg-white/10">Laporan Keuangan</span>
+              </div>
+
+              <div class="flex flex-wrap gap-3 mt-6">
+                <a href="https://katalog.bukupedia.co.id/2023/07/kiat-jitu-membuat-aplikasi-simpan-pinjam.html" target="_blank" rel="noopener"
+                   class="btn-grad inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold">
+                  Lihat di Penerbit <span aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>
